@@ -11,22 +11,22 @@
   <project remote="jhnc-oss"
            name="bitbake"
            path="bitbake"
-           revision="51fd94a67fa17650a9ff623492005972bbc7d26f" />
+           revision="6e260eb6ab1631607ea414d9ff8ede1155faa5d9" />
 
   <project remote="jhnc-oss"
            name="openembedded-core"
            path="openembedded-core"
-           revision="0f03c732a0a2d0506b41b1abe60b3f368b2300dc" />
+           revision="16a03ed6c2db2fa1d7edac4f288a74958a00eb9f" />
 
   <project remote="jhnc-oss"
            name="meta-yocto"
            path="meta-yocto"
-           revision="7c25b11156553145fa6b241a2d4f65d94438f804" />
+           revision="e941c69844c28fc40c4f149251f7281207525abe" />
 
   <project remote="jhnc-oss"
            name="yocto-docs"
            path="yocto-docs"
-           revision="a2cc1f5b86f3cdc9ad3257a2545322c5169da3ca" />
+           revision="a361ccfc75eb853805e5acd4ab32b439f6d0af06" />
 
   <!-- Additional layers -->
   <project remote="jhnc-oss"
