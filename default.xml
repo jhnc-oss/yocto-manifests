@@ -10,59 +10,59 @@
   <!-- Core repositories: pinned to Yocto 6.0.4 SRCREV -->
   <project remote="jhnc-oss"
            name="bitbake"
-           path="bitbake"
+           path="layers/bitbake"
            revision="6e260eb6ab1631607ea414d9ff8ede1155faa5d9" />
 
   <project remote="jhnc-oss"
            name="openembedded-core"
-           path="openembedded-core"
+           path="layers/openembedded-core"
            revision="16a03ed6c2db2fa1d7edac4f288a74958a00eb9f" />
 
   <project remote="jhnc-oss"
            name="meta-yocto"
-           path="meta-yocto"
+           path="layers/meta-yocto"
            revision="e941c69844c28fc40c4f149251f7281207525abe" />
 
   <project remote="jhnc-oss"
            name="yocto-docs"
-           path="yocto-docs"
+           path="layers/yocto-docs"
            revision="a361ccfc75eb853805e5acd4ab32b439f6d0af06" />
 
   <!-- Additional layers -->
   <project remote="jhnc-oss"
            name="protos"
-           path="protos"
+           path="layers/protos"
            revision="wrynose" />
 
   <project remote="jhnc-oss"
            name="meta-clang"
-           path="meta-clang"
+           path="layers/meta-clang"
            revision="wrynose" />
 
   <project remote="jhnc-oss"
            name="meta-openembedded"
-           path="meta-oe"
+           path="layers/meta-oe"
            revision="wrynose" />
 
   <project remote="jhnc-oss"
            name="meta-qt6"
-           path="meta-qt6"
+           path="layers/meta-qt6"
            revision="refs/tags/v6.12.0" />
 
   <project remote="jhnc-oss"
            name="meta-selinux"
-           path="meta-selinux"
+           path="layers/meta-selinux"
            revision="wrynose" />
 
   <project remote="jhnc-oss"
            name="meta-security"
-           path="meta-security"
+           path="layers/meta-security"
            revision="wrynose" />
 
   <!-- TODO: replace master with a validated commit -->
   <project remote="jhnc-oss"
            name="yocto-meta-kf6"
-           path="meta-kf6"
+           path="layers/meta-kf6"
            revision="master" />
 
 </manifest>
