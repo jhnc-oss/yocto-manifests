@@ -32,7 +32,8 @@
   <project remote="jhnc-oss"
            name="protos"
            path="layers/protos"
-           revision="wrynose" />
+           revision="10cce3bfdaf86369bceb83811c06a0941a790cdc" />
+            <!-- TODO ^^^ Revert revision -->
 
   <project remote="jhnc-oss"
            name="meta-clang"
